@@ -7,14 +7,34 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "edit_predictions": {
+    "provider": "zed",
+  },
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "project_panel": {
+    "dock": "right",
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)",
+  },
   "agent_buffer_font_size": 16.0,
   "agent_ui_font_size": 18.0,
   "disable_ai": false,
-  "features": {
-    "edit_prediction_provider": "zed",
-  },
   "agent": {
-    "always_allow_tool_actions": true,
+    "tool_permissions": {
+      "default": "allow",
+    },
+    "dock": "right",
     "default_profile": "write",
     "default_model": {
       "provider": "zed.dev",
@@ -27,7 +47,7 @@
   "ui_font_size": 15,
   "buffer_font_size": 15.0,
   "theme": {
-    "mode": "system",
+    "mode": "dark",
     "light": "One Light",
     "dark": "Catbox",
   },
@@ -55,27 +75,6 @@
       // "language_servers": ["tsgo"],
       "code_actions_on_format": {
         "source.fixAll.eslint": true,
-      },
-    },
-    "Zig": {
-      "formatter": "language_server",
-      "language_servers": ["zls", "..."],
-      "format_on_save": "on",
-      "code_actions_on_format": {
-        "source.fixAll": true,
-        "source.organizeImports": true,
-      },
-    },
-  },
-  "lsp": {
-    "zls": {
-      "initialization_options": {
-        "enable_build_on_save": true,
-      },
-    },
-    "biome": {
-      "settings": {
-        "require_config_file": true,
       },
     },
   },
